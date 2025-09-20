@@ -1,0 +1,21 @@
+[project]
+name = "app"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Katerina Vatagina", email = "katya.vat40@gmail.com" }
+]
+dependencies = [
+  "flet"
+]
+
+[tool.flet]
+org = "com.mycompany"
+product = "MyApp"
+company = "My Company"
+copyright = "Copyright (C) 2025 by My Company"
+
+[tool.flet.app]
+path = "main.py"

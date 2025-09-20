@@ -1,0 +1,68 @@
+# Игнорировать файлы и папки виртуального окружения Python
+venv/
+.env/
+.venv/
+ENV/
+
+# Игнорировать кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Игнорировать скомпилированные исполняемые файлы и дистрибутивы
+main.exe
+OptimalCutting.exe
+MyAppInstaller.exe
+dist/
+build/
+
+# Игнорировать файлы установщика
+*.iss
+*.msi
+*.exe
+
+# Игнорировать файлы спецификации PyInstaller
+*.spec
+
+# Игнорировать кэш IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Игнорировать логи и временные файлы
+*.log
+*.tmp
+*.temp
+
+# Игнорировать файлы базы данных (если есть)
+*.db
+*.sqlite
+
+# Игнорировать системные файлы
+.DS_Store
+Thumbs.db
+
+# Игнорировать тестовые отчеты и кэш
+.pytest_cache/
+.coverage
+htmlcov/
